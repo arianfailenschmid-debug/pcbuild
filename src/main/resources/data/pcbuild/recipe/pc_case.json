@@ -6,11 +6,11 @@
   "III"
  ],
  "key": {
-  "P": {
-   "item": "minecraft:glass_pane"
-  },
   "I": {
    "item": "minecraft:iron_ingot"
+  },
+  "P": {
+   "item": "minecraft:glass_pane"
   }
  },
  "result": {

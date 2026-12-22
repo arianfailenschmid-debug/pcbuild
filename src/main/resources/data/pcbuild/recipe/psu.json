@@ -6,11 +6,11 @@
   "III"
  ],
  "key": {
-  "R": {
-   "item": "minecraft:redstone"
-  },
   "I": {
    "item": "minecraft:iron_ingot"
+  },
+  "R": {
+   "item": "minecraft:redstone"
   }
  },
  "result": {

@@ -2,11 +2,14 @@
  "itemGroup.pcbuild": "PC Builder",
  "block.pcbuild.pc_case": "PC Case",
  "item.pcbuild.motherboard": "Motherboard",
- "item.pcbuild.cpu": "Processor (CPU)",
+ "item.pcbuild.cpu": "Corex 9 Processor",
  "item.pcbuild.cooler": "CPU Cooler",
- "item.pcbuild.ram": "RGB RAM",
- "item.pcbuild.gpu": "Graphics Card",
+ "item.pcbuild.ram": "Pulse 32GB RGB RAM",
+ "item.pcbuild.gpu": "Vortex X9 Graphics Card",
  "item.pcbuild.ssd": "NVMe SSD",
- "item.pcbuild.psu": "Power Supply",
- "item.pcbuild.panel": "Glass Side Panel"
+ "item.pcbuild.psu": "Titan 1000W Power Supply",
+ "item.pcbuild.panel": "Glass Side Panel",
+ "block.pcbuild.monitor": "Monitor",
+ "block.pcbuild.keyboard": "Keyboard",
+ "block.pcbuild.mouse": "Mouse"
 }

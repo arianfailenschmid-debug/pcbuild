@@ -25,10 +25,20 @@ public class PcBuild {
             BlockBehaviour.Properties.of().strength(1.5f).sound(SoundType.METAL).noOcclusion()
                     .lightLevel(s -> s.getValue(PcCaseBlock.ON) ? 9 : 0));
 
+    static final DeferredBlock<DeskBlock> MONITOR = BLOCKS.registerBlock("monitor", DeskBlock::new,
+            BlockBehaviour.Properties.of().strength(1f).sound(SoundType.METAL).noOcclusion());
+    static final DeferredBlock<DeskBlock> KEYBOARD = BLOCKS.registerBlock("keyboard", DeskBlock::new,
+            BlockBehaviour.Properties.of().strength(1f).sound(SoundType.METAL).noOcclusion());
+    static final DeferredBlock<DeskBlock> MOUSE = BLOCKS.registerBlock("mouse", DeskBlock::new,
+            BlockBehaviour.Properties.of().strength(1f).sound(SoundType.METAL).noOcclusion());
+
     static final List<DeferredItem<Item>> PARTS = new ArrayList<>();
 
     static {
         ITEMS.registerSimpleBlockItem(CASE);
+        ITEMS.registerSimpleBlockItem(MONITOR);
+        ITEMS.registerSimpleBlockItem(KEYBOARD);
+        ITEMS.registerSimpleBlockItem(MOUSE);
         // same order as PcCaseBlock.PARTS
         for (String name : new String[] {"motherboard", "cpu", "cooler", "ram", "ssd", "gpu", "psu", "panel"}) {
             PARTS.add(ITEMS.registerSimpleItem(name));
@@ -38,6 +48,9 @@ public class PcBuild {
                 .icon(() -> CASE.get().asItem().getDefaultInstance())
                 .displayItems((params, out) -> {
                     out.accept(CASE.get());
+                    out.accept(MONITOR.get());
+                    out.accept(KEYBOARD.get());
+                    out.accept(MOUSE.get());
                     PARTS.forEach(p -> out.accept(p.get()));
                 }).build());
     }

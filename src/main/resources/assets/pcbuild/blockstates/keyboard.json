@@ -1,0 +1,20 @@
+{
+ "variants": {
+  "facing=north": {
+   "model": "pcbuild:block/keyboard",
+   "y": 0
+  },
+  "facing=east": {
+   "model": "pcbuild:block/keyboard",
+   "y": 90
+  },
+  "facing=south": {
+   "model": "pcbuild:block/keyboard",
+   "y": 180
+  },
+  "facing=west": {
+   "model": "pcbuild:block/keyboard",
+   "y": 270
+  }
+ }
+}

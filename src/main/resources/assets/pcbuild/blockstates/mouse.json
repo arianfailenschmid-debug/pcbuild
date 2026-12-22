@@ -1,0 +1,20 @@
+{
+ "variants": {
+  "facing=north": {
+   "model": "pcbuild:block/mouse",
+   "y": 0
+  },
+  "facing=east": {
+   "model": "pcbuild:block/mouse",
+   "y": 90
+  },
+  "facing=south": {
+   "model": "pcbuild:block/mouse",
+   "y": 180
+  },
+  "facing=west": {
+   "model": "pcbuild:block/mouse",
+   "y": 270
+  }
+ }
+}
