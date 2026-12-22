@@ -1,0 +1,8 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="All Rights Reserved"
+[[mods]]
+modId="pcbuild"
+version="0.1.0"
+displayName="PC Builder"
+description="Build detailed PCs part by part."

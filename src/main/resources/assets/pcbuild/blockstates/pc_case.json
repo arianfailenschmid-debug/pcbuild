@@ -1,0 +1,824 @@
+{
+ "multipart": [
+  {
+   "when": {
+    "facing": "north"
+   },
+   "apply": {
+    "model": "pcbuild:block/case",
+    "y": 0
+   }
+  },
+  {
+   "when": {
+    "facing": "north",
+    "on": "false"
+   },
+   "apply": {
+    "model": "pcbuild:block/fans",
+    "y": 0
+   }
+  },
+  {
+   "when": {
+    "facing": "north",
+    "on": "false",
+    "motherboard": "true"
+   },
+   "apply": {
+    "model": "pcbuild:block/motherboard",
+    "y": 0
+   }
+  },
+  {
+   "when": {
+    "facing": "north",
+    "on": "false",
+    "cpu": "true"
+   },
+   "apply": {
+    "model": "pcbuild:block/cpu",
+    "y": 0
+   }
+  },
+  {
+   "when": {
+    "facing": "north",
+    "on": "false",
+    "cooler": "true"
+   },
+   "apply": {
+    "model": "pcbuild:block/cooler",
+    "y": 0
+   }
+  },
+  {
+   "when": {
+    "facing": "north",
+    "on": "false",
+    "ram": "true"
+   },
+   "apply": {
+    "model": "pcbuild:block/ram",
+    "y": 0
+   }
+  },
+  {
+   "when": {
+    "facing": "north",
+    "on": "false",
+    "gpu": "true"
+   },
+   "apply": {
+    "model": "pcbuild:block/gpu",
+    "y": 0
+   }
+  },
+  {
+   "when": {
+    "facing": "north",
+    "on": "false",
+    "ssd": "true"
+   },
+   "apply": {
+    "model": "pcbuild:block/ssd",
+    "y": 0
+   }
+  },
+  {
+   "when": {
+    "facing": "north",
+    "on": "false",
+    "psu": "true"
+   },
+   "apply": {
+    "model": "pcbuild:block/psu",
+    "y": 0
+   }
+  },
+  {
+   "when": {
+    "facing": "north",
+    "on": "false",
+    "panel": "true"
+   },
+   "apply": {
+    "model": "pcbuild:block/panel",
+    "y": 0
+   }
+  },
+  {
+   "when": {
+    "facing": "north",
+    "on": "true"
+   },
+   "apply": {
+    "model": "pcbuild:block/fans_on",
+    "y": 0
+   }
+  },
+  {
+   "when": {
+    "facing": "north",
+    "on": "true",
+    "motherboard": "true"
+   },
+   "apply": {
+    "model": "pcbuild:block/motherboard_on",
+    "y": 0
+   }
+  },
+  {
+   "when": {
+    "facing": "north",
+    "on": "true",
+    "cpu": "true"
+   },
+   "apply": {
+    "model": "pcbuild:block/cpu_on",
+    "y": 0
+   }
+  },
+  {
+   "when": {
+    "facing": "north",
+    "on": "true",
+    "cooler": "true"
+   },
+   "apply": {
+    "model": "pcbuild:block/cooler_on",
+    "y": 0
+   }
+  },
+  {
+   "when": {
+    "facing": "north",
+    "on": "true",
+    "ram": "true"
+   },
+   "apply": {
+    "model": "pcbuild:block/ram_on",
+    "y": 0
+   }
+  },
+  {
+   "when": {
+    "facing": "north",
+    "on": "true",
+    "gpu": "true"
+   },
+   "apply": {
+    "model": "pcbuild:block/gpu_on",
+    "y": 0
+   }
+  },
+  {
+   "when": {
+    "facing": "north",
+    "on": "true",
+    "ssd": "true"
+   },
+   "apply": {
+    "model": "pcbuild:block/ssd_on",
+    "y": 0
+   }
+  },
+  {
+   "when": {
+    "facing": "north",
+    "on": "true",
+    "psu": "true"
+   },
+   "apply": {
+    "model": "pcbuild:block/psu_on",
+    "y": 0
+   }
+  },
+  {
+   "when": {
+    "facing": "north",
+    "on": "true",
+    "panel": "true"
+   },
+   "apply": {
+    "model": "pcbuild:block/panel_on",
+    "y": 0
+   }
+  },
+  {
+   "when": {
+    "facing": "east"
+   },
+   "apply": {
+    "model": "pcbuild:block/case",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "facing": "east",
+    "on": "false"
+   },
+   "apply": {
+    "model": "pcbuild:block/fans",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "facing": "east",
+    "on": "false",
+    "motherboard": "true"
+   },
+   "apply": {
+    "model": "pcbuild:block/motherboard",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "facing": "east",
+    "on": "false",
+    "cpu": "true"
+   },
+   "apply": {
+    "model": "pcbuild:block/cpu",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "facing": "east",
+    "on": "false",
+    "cooler": "true"
+   },
+   "apply": {
+    "model": "pcbuild:block/cooler",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "facing": "east",
+    "on": "false",
+    "ram": "true"
+   },
+   "apply": {
+    "model": "pcbuild:block/ram",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "facing": "east",
+    "on": "false",
+    "gpu": "true"
+   },
+   "apply": {
+    "model": "pcbuild:block/gpu",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "facing": "east",
+    "on": "false",
+    "ssd": "true"
+   },
+   "apply": {
+    "model": "pcbuild:block/ssd",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "facing": "east",
+    "on": "false",
+    "psu": "true"
+   },
+   "apply": {
+    "model": "pcbuild:block/psu",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "facing": "east",
+    "on": "false",
+    "panel": "true"
+   },
+   "apply": {
+    "model": "pcbuild:block/panel",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "facing": "east",
+    "on": "true"
+   },
+   "apply": {
+    "model": "pcbuild:block/fans_on",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "facing": "east",
+    "on": "true",
+    "motherboard": "true"
+   },
+   "apply": {
+    "model": "pcbuild:block/motherboard_on",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "facing": "east",
+    "on": "true",
+    "cpu": "true"
+   },
+   "apply": {
+    "model": "pcbuild:block/cpu_on",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "facing": "east",
+    "on": "true",
+    "cooler": "true"
+   },
+   "apply": {
+    "model": "pcbuild:block/cooler_on",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "facing": "east",
+    "on": "true",
+    "ram": "true"
+   },
+   "apply": {
+    "model": "pcbuild:block/ram_on",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "facing": "east",
+    "on": "true",
+    "gpu": "true"
+   },
+   "apply": {
+    "model": "pcbuild:block/gpu_on",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "facing": "east",
+    "on": "true",
+    "ssd": "true"
+   },
+   "apply": {
+    "model": "pcbuild:block/ssd_on",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "facing": "east",
+    "on": "true",
+    "psu": "true"
+   },
+   "apply": {
+    "model": "pcbuild:block/psu_on",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "facing": "east",
+    "on": "true",
+    "panel": "true"
+   },
+   "apply": {
+    "model": "pcbuild:block/panel_on",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "facing": "south"
+   },
+   "apply": {
+    "model": "pcbuild:block/case",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "facing": "south",
+    "on": "false"
+   },
+   "apply": {
+    "model": "pcbuild:block/fans",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "facing": "south",
+    "on": "false",
+    "motherboard": "true"
+   },
+   "apply": {
+    "model": "pcbuild:block/motherboard",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "facing": "south",
+    "on": "false",
+    "cpu": "true"
+   },
+   "apply": {
+    "model": "pcbuild:block/cpu",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "facing": "south",
+    "on": "false",
+    "cooler": "true"
+   },
+   "apply": {
+    "model": "pcbuild:block/cooler",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "facing": "south",
+    "on": "false",
+    "ram": "true"
+   },
+   "apply": {
+    "model": "pcbuild:block/ram",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "facing": "south",
+    "on": "false",
+    "gpu": "true"
+   },
+   "apply": {
+    "model": "pcbuild:block/gpu",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "facing": "south",
+    "on": "false",
+    "ssd": "true"
+   },
+   "apply": {
+    "model": "pcbuild:block/ssd",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "facing": "south",
+    "on": "false",
+    "psu": "true"
+   },
+   "apply": {
+    "model": "pcbuild:block/psu",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "facing": "south",
+    "on": "false",
+    "panel": "true"
+   },
+   "apply": {
+    "model": "pcbuild:block/panel",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "facing": "south",
+    "on": "true"
+   },
+   "apply": {
+    "model": "pcbuild:block/fans_on",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "facing": "south",
+    "on": "true",
+    "motherboard": "true"
+   },
+   "apply": {
+    "model": "pcbuild:block/motherboard_on",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "facing": "south",
+    "on": "true",
+    "cpu": "true"
+   },
+   "apply": {
+    "model": "pcbuild:block/cpu_on",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "facing": "south",
+    "on": "true",
+    "cooler": "true"
+   },
+   "apply": {
+    "model": "pcbuild:block/cooler_on",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "facing": "south",
+    "on": "true",
+    "ram": "true"
+   },
+   "apply": {
+    "model": "pcbuild:block/ram_on",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "facing": "south",
+    "on": "true",
+    "gpu": "true"
+   },
+   "apply": {
+    "model": "pcbuild:block/gpu_on",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "facing": "south",
+    "on": "true",
+    "ssd": "true"
+   },
+   "apply": {
+    "model": "pcbuild:block/ssd_on",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "facing": "south",
+    "on": "true",
+    "psu": "true"
+   },
+   "apply": {
+    "model": "pcbuild:block/psu_on",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "facing": "south",
+    "on": "true",
+    "panel": "true"
+   },
+   "apply": {
+    "model": "pcbuild:block/panel_on",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "facing": "west"
+   },
+   "apply": {
+    "model": "pcbuild:block/case",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "facing": "west",
+    "on": "false"
+   },
+   "apply": {
+    "model": "pcbuild:block/fans",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "facing": "west",
+    "on": "false",
+    "motherboard": "true"
+   },
+   "apply": {
+    "model": "pcbuild:block/motherboard",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "facing": "west",
+    "on": "false",
+    "cpu": "true"
+   },
+   "apply": {
+    "model": "pcbuild:block/cpu",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "facing": "west",
+    "on": "false",
+    "cooler": "true"
+   },
+   "apply": {
+    "model": "pcbuild:block/cooler",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "facing": "west",
+    "on": "false",
+    "ram": "true"
+   },
+   "apply": {
+    "model": "pcbuild:block/ram",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "facing": "west",
+    "on": "false",
+    "gpu": "true"
+   },
+   "apply": {
+    "model": "pcbuild:block/gpu",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "facing": "west",
+    "on": "false",
+    "ssd": "true"
+   },
+   "apply": {
+    "model": "pcbuild:block/ssd",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "facing": "west",
+    "on": "false",
+    "psu": "true"
+   },
+   "apply": {
+    "model": "pcbuild:block/psu",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "facing": "west",
+    "on": "false",
+    "panel": "true"
+   },
+   "apply": {
+    "model": "pcbuild:block/panel",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "facing": "west",
+    "on": "true"
+   },
+   "apply": {
+    "model": "pcbuild:block/fans_on",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "facing": "west",
+    "on": "true",
+    "motherboard": "true"
+   },
+   "apply": {
+    "model": "pcbuild:block/motherboard_on",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "facing": "west",
+    "on": "true",
+    "cpu": "true"
+   },
+   "apply": {
+    "model": "pcbuild:block/cpu_on",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "facing": "west",
+    "on": "true",
+    "cooler": "true"
+   },
+   "apply": {
+    "model": "pcbuild:block/cooler_on",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "facing": "west",
+    "on": "true",
+    "ram": "true"
+   },
+   "apply": {
+    "model": "pcbuild:block/ram_on",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "facing": "west",
+    "on": "true",
+    "gpu": "true"
+   },
+   "apply": {
+    "model": "pcbuild:block/gpu_on",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "facing": "west",
+    "on": "true",
+    "ssd": "true"
+   },
+   "apply": {
+    "model": "pcbuild:block/ssd_on",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "facing": "west",
+    "on": "true",
+    "psu": "true"
+   },
+   "apply": {
+    "model": "pcbuild:block/psu_on",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "facing": "west",
+    "on": "true",
+    "panel": "true"
+   },
+   "apply": {
+    "model": "pcbuild:block/panel_on",
+    "y": 270
+   }
+  }
+ ]
+}
